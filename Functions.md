@@ -1,4 +1,4 @@
-_**css()**_ 
+## _**css()**_ 
 
 Syntax:
 ```js
@@ -15,7 +15,7 @@ css('#p1',{
 Use : To edit css properties through js.
 ***
 
-_**click()**_ 
+## _**click()**_ 
 
 Syntax:
 ```js
@@ -31,7 +31,7 @@ Use : To make it easier to detect clicks .To use event properties, add the argum
 
 
 
-_**hover()**_ 
+## _**hover()**_ 
 
 Syntax:
 ```js
