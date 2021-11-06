@@ -12,4 +12,4 @@ click() : The event listener made easy.
 ```
 click('#p1',function)
 ```
-To add the event , add the argument e/event to your function 
+To use event properties, add the argument e/event to your function 
