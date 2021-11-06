@@ -1,24 +1,46 @@
-css(selector,props) : Edit css properties directly through javascript.
+_**css()**_ 
+
+Syntax:
+```js
+css(selector,props)
+```
+
+Example: 
 ```js
 css('#p1',{
     'color':'blue',
     'background':'yellow'
 })
 ```
-
+Use : To edit css properties through js.
 ***
 
-click(selector,functionToRun) : The event listener made easy.
-```
-click('#p1',function)
-```
-To use event properties, add the argument e/event to your function 
+_**click()**_ 
 
+Syntax:
+```js
+click(selector,function)
+```
 
+Example: 
+```js
+css('#p1',myFunction)
+```
+Use : To make it easier to detect clicks .To use event properties, add the argument e/event to your function 
 ***
 
-hover(selector,functionToRun) : The event listener made easy.
+
+
+_**hover()**_ 
+
+Syntax:
+```js
+hover(selector,function)
 ```
-click('#p1',function)
+
+Example: 
+```js
+hover('#p1',myFunction)
 ```
-To use event properties, add the argument e/event to your function 
+Use : To make it easier to detect hover overs.To use event properties, add the argument e/event to your function 
+***
